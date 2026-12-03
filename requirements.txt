@@ -1,0 +1,22 @@
+# Deep Learning (CPU uniquement)
+tensorflow-cpu>=2.16,<2.18
+numpy>=1.26,<2.0
+pandas>=2.2,<3.0
+scikit-learn>=1.4,<2.0
+Pillow>=10.3,<12.0
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<0.14
+
+# Notebooks et interface
+jupyterlab>=4.2,<5.0
+ipykernel>=6.29,<7.0
+streamlit>=1.35,<2.0
+
+# Téléchargement Kaggle et utilitaires
+kaggle>=1.6,<2.0
+tqdm>=4.66,<5.0
+opencv-python-headless>=4.10,<5.0
+
+# Optionnel pour l'export mobile
+# tf2onnx>=1.16,<2.0
+# onnxruntime>=1.18,<2.0
