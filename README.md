@@ -1,6 +1,12 @@
 # Détection des maladies des plantes
 
-Projet Deep Learning de classification des feuilles de **tomate**, **pomme de terre** et **vigne** à partir du dataset PlantVillage. Le pipeline utilise TensorFlow CPU, MobileNetV2, une interface Streamlit et une base SQLite locale.
+Projet Deep Learning de classification des feuilles de **tomate**, **pomme de terre** et **poivron** à partir du dataset PlantVillage. Le pipeline utilise TensorFlow CPU, MobileNetV2, une interface Streamlit et une base SQLite locale.
+
+## Reproduire une prédiction
+
+Les [indices de classes](results/metrics/class_indices.json) indiquent les libellés du modèle. Les poids entraînés et les images doivent être produits localement avec les notebooks ci-dessous.
+
+Après entraînement, lancez `python test_predictions.py` à la racine. Le script affiche un exemple par classe disponible avec sa prédiction et son score. Ce contrôle rapide complète l’évaluation sur le jeu de test. Le score d’une image ne mesure pas la précision globale.
 
 ## Fonctionnalités
 
